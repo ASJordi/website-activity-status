@@ -1,7 +1,7 @@
 url: https://weather-app-backend-y96o.onrender.com/api/
-status: down
-code: 429
-responseTime: 39
-lastUpdated: 2026-12-19T18:54:36.244Z
+status: up
+code: 200
+responseTime: 40209
+lastUpdated: 2026-12-19T21:54:47.568Z
 startTime: 2023-01-08T02:18:43.000Z
 generator: Upptime <https://github.com/upptime/upptime>
